@@ -1,7 +1,7 @@
 
 # Proyecto Scrapy `v`
 
-Este repositorio contiene un proyecto Scrapy llamado `Scrapy-Herramientas` para extraer datos de sitios web (http://quotes.toscrape.com/) de manera eficiente. Este README describe cómo instalar, configurar, ejecutar y exportar datos del spider.
+Este repositorio contiene un proyecto Scrapy llamado `Scrapy-Herramientas` para extraer datos de sitios web (https://www.worldometers.info/world-population/) de manera eficiente. Este README describe cómo instalar, configurar, ejecutar y exportar datos del spider.
 
 ## Requisitos
 
@@ -59,16 +59,12 @@ scrapy crawl v_spider
 
 2. Exportar resultados a CSV:
 
-```bash
-scrapy crawl quotes -o quotes.csv
-```
+ 
+python -m scrapy crawl world_population -o world_population.csv
 
 3. Exportar resultados a JSON:
 
-```bash
-scrapy crawl quotes -o quotes.json
-```
-
+python -m scrapy crawl world_population -o world_population.json
 ## Notas
 
 - Asegúrate de que la URL objetivo sea accesible y que el spider esté correctamente configurado.

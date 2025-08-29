@@ -12,6 +12,13 @@ BOT_NAME = "quotes_scraper"
 SPIDER_MODULES = ["quotes_scraper.spiders"]
 NEWSPIDER_MODULE = "quotes_scraper.spiders"
 
+from shutil import which
+
+SELENIUM_DRIVER_NAME = 'chrome'
+SELENIUM_DRIVER_EXECUTABLE_PATH = which("chromedriver")  # o ruta completa
+SELENIUM_DRIVER_ARGUMENTS = ['--headless']  # opcional
+
+
 ADDONS = {}
 
 
